@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "77023788996",
+    "project_id": "axius-3a4ff",
+    "storage_bucket": "axius-3a4ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77023788996:android:928f8de4979e32c5036e91",
+        "android_client_info": {
+          "package_name": "com.Fasyl.Axius"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "77023788996-28cgm26dmndcof9i8cu3s6i36adj51pf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Fasyl.Axius",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "77023788996-ccob91q2bu36ft2uv0sonl4lansdol6s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3xanH4mYR3Mh5o3LIkISq-E7lrdGRNrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "77023788996-ccob91q2bu36ft2uv0sonl4lansdol6s.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "77023788996-pbmi8ogof471cfsejl9t3lan980nf2lq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.Fasyl.Axius"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
